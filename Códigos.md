@@ -130,26 +130,15 @@ imagens: lista de nomes de imagens.
 redes: mapa com URLs do Facebook, Instagram, Twitter.
 
 # Extras (detalhes visuais e funcionais)
-```
+
 Image.asset(...): carrega imagem de arquivos locais (pasta assets/).
-```
 
-```
 SizedBox: define espaçamento ou tamanho fixo.
-```
 
-```
 ClipRRect: arredonda as bordas das imagens.
-```
 
-```
 SingleChildScrollView: permite rolar o conteúdo verticalmente.
-```
 
-```
 ListView.separated: exibe imagens com espaço entre elas.
-```
 
-```
 ElevatedButton: botão com elevação, usado para abrir os links oficiais.
-```
