@@ -1,4 +1,4 @@
-# Antigo
+# Guia de telas antigo
 
 # Menu Inicial
 
@@ -41,4 +41,4 @@
 # Galeria de Imagens
 ![Galeria de Imagens](https://github.com/user-attachments/assets/70f857fb-c554-45c0-82c1-796215eac1f5)
 
-# Novo
+# Guia de telas novo
