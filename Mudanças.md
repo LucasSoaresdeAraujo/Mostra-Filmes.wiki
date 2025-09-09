@@ -6,4 +6,4 @@ A aplicação foi pensada e esquematizada pela dupla, mas o aluno Lucas Soares f
 
 # Novo
 
-Na continuação da aplicação acabaram acontecendo mudanças como a remoção do trailer no aplicativo, não há mais a bilheteria dos filmes e o rolamento de tela (scroll) horizontal, as widgets text
+Na continuação da aplicação acabaram acontecendo mudanças como a remoção do trailer no aplicativo, não há mais a bilheteria dos filmes e o rolamento de tela (scroll) horizontal, as widgets TextField e
