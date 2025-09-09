@@ -1,6 +1,6 @@
 # Diagrama de Classes antigo
 
-![<img width="1195" height="651" alt="image" src="https://github.com/user-attachments/assets/cdaacabd-841a-4492-a3ba-030891a30cea" />]
+<img width="1195" height="651" alt="image" src="https://github.com/user-attachments/assets/cdaacabd-841a-4492-a3ba-030891a30cea" />
 
 # Diagramas de Classes Corrigido
 
