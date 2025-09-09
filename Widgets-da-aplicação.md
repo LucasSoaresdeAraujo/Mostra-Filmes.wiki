@@ -15,9 +15,3 @@ Para o botão de "voltar", ajudando o usuário a retornar ao menu inicial, caso 
 
 # Container
 Para o agrupamento de textos e imagens, além da estilização de margens e cores.
-
-# TextField
-Para implementar uma barra de pesquisa.
-
-# ListView
-Seria usado para criar uma barra de rolagem, assim fazendo uma transição da parte de "Detalhes do filme" para "Galeria de imagens". 
